@@ -3,6 +3,40 @@
 Sistem Informasi Perencanaan dan Penjadwalan Proyek berbasis **Laravel 12**, **PHP 8.2+**, dan **SQLite**.
 Studi kasus: **Pengadaan Sistem Informasi pada Perusahaan** (materi GanttProject Bab 4).
 
+## Tampilan Aplikasi
+
+Berikut screenshot asli aplikasi yang dijalankan secara lokal dengan data demonstrasi proyek **PRJ-2026-01 — Pengadaan Sistem Informasi Perusahaan**.
+
+### Dashboard
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+*Dashboard: ringkasan proyek, status aktivitas, jadwal terdekat, aktivitas kritis, dan beban sumber daya.*
+
+### Manajemen Proyek
+
+![Manajemen Proyek](docs/screenshots/manajemen-proyek.png)
+
+*Manajemen Proyek: daftar proyek demonstrasi beserta progres, jumlah aktivitas, dan tombol cepat ke Gantt serta CPM.*
+
+### Gantt Chart
+
+![Gantt Chart](docs/screenshots/gantt-chart.png)
+
+*Gantt Chart: 13 aktivitas selama 57 hari. Batang merah menandai aktivitas di jalur kritis, panah menunjukkan dependensi Finish-to-Start, dan garis merah adalah hari ini.*
+
+### Network Diagram
+
+![Network Diagram](docs/screenshots/network-diagram.png)
+
+*Network Diagram: setiap node menampilkan ES, EF, LS, LF, dan Total Float. Panah merah adalah jalur kritis. Diagram dapat digeser ke kanan untuk melihat aktivitas berikutnya.*
+
+### Analisis CPM
+
+![Analisis CPM](docs/screenshots/analisis-cpm.png)
+
+*Analisis CPM: jalur kritis, tabel perhitungan ES/EF/LS/LF/Total Float untuk 13 aktivitas, dan tabel 14 dependensi Finish-to-Start.*
+
 ## Fitur
 
 1. **Dashboard** — statistik proyek, aktivitas, aktivitas kritis, sumber daya, rata-rata progres, status aktivitas, ringkasan jadwal terdekat, daftar aktivitas kritis, dan beban sumber daya. Semua data diambil dari database.
